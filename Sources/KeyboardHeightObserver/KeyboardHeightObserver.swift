@@ -40,7 +40,7 @@ public class KeyboardHeightObserver: ObservableObject {
 
     @MainActor fileprivate func set(newHeight: CGFloat) {
         withAnimation(.spring()) {
-            self.height = height
+            self.height = newHeight
         }
     }
 }
